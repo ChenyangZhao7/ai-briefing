@@ -1,4 +1,4 @@
-# AI Daily Digest
+# AI Briefing
 
 **English** | [中文](README.zh-CN.md)
 
@@ -23,7 +23,7 @@ All tests run offline and never touch the network.
 
 ## Deployment (about five minutes)
 
-1. Create a repository on GitHub named `ai-daily-digest` (public or private; do not initialise it with a README or .gitignore).
+1. Create a repository on GitHub named `ai-briefing` (public or private; do not initialise it with a README or .gitignore).
 2. Push from your machine:
 
    ```bash
