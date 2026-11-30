@@ -27,7 +27,7 @@ All tests run offline and never touch the network.
 2. Push from your machine:
 
    ```bash
-   git remote add origin https://github.com/ChenyangZhao7/ai-daily-digest.git
+   git remote add origin https://github.com/ChenyangZhao7/ai-briefing.git
    git branch -M main
    git push -u origin main
    ```
